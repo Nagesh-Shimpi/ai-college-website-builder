@@ -7,6 +7,16 @@ EduLaunch is an AI-powered platform that automatically generates a complete prof
 
 *(Note: If you just deployed, the link might take a minute or two to become fully active as GitHub Pages builds the site).*
 
+### 📸 Screenshots
+
+**1. Admin Dashboard**
+The central hub for managing admissions, notices, and inquiries.
+![Admin Dashboard](./public/dashboard.png)
+
+**2. Generated College Website**
+The final, professional AI-generated website for the institution.
+![Generated Website](./public/website.png)
+
 ### 🚀 How to Run Locally
 
 If you want to run this project on your local machine, follow these steps:
