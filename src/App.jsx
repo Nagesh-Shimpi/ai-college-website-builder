@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import LandingPage from './pages/LandingPage'
 import LoginPage from './pages/LoginPage'
 import RegisterPage from './pages/RegisterPage'
@@ -8,7 +8,7 @@ import GeneratedSite from './pages/GeneratedSite'
 
 export default function App() {
   return (
-    <HashRouter>
+    <BrowserRouter basename="/ai-college-website-builder/">
       <Routes>
         <Route path="/"            element={<LandingPage />} />
         <Route path="/login"       element={<LoginPage />} />
@@ -17,6 +17,6 @@ export default function App() {
         <Route path="/dashboard"   element={<AdminDashboard />} />
         <Route path="/:slug/*"     element={<GeneratedSite />} />
       </Routes>
-    </HashRouter>
+    </BrowserRouter>
   )
 }
