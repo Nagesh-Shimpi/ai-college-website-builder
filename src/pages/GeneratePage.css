@@ -1,0 +1,70 @@
+.generate-page {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden; padding: 2rem;
+}
+.gen-bg { position: absolute; inset: 0; }
+.gen-orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.3; }
+.gen-orb.orb-1 { width: 500px; height: 500px; background: var(--primary); top: -200px; right: -100px; }
+.gen-orb.orb-2 { width: 350px; height: 350px; background: var(--accent); bottom: -100px; left: -50px; }
+.gen-grid {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(var(--border) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px; opacity: 0.2;
+}
+
+.gen-card {
+  position: relative; z-index: 1;
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  padding: 3rem 2.5rem;
+  max-width: 520px; width: 100%;
+  text-align: center;
+}
+.gen-logo { font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; margin-bottom: 1.5rem; }
+.gen-icon { font-size: 3.5rem; margin-bottom: 1.5rem; display: block; }
+.gen-card h2 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+
+.gen-steps {
+  text-align: left;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+.gen-step {
+  display: flex; align-items: center; gap: 0.6rem;
+  font-size: 0.88rem; padding: 0.3rem 0;
+  color: var(--text-muted);
+}
+.gen-step.active  { color: var(--primary-light); font-weight: 500; }
+.gen-step.done    { color: var(--success); }
+.gen-step-icon { font-size: 0.8rem; }
+
+.gen-progress {
+  height: 6px; background: var(--border);
+  border-radius: 3px; overflow: hidden;
+}
+.gen-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+.gen-pct { font-size: 0.85rem; margin-top: 0.5rem; }
+
+.gen-success-icon { font-size: 4rem; margin-bottom: 1rem; }
+.gen-url {
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1.25rem;
+  font-size: 0.9rem; color: var(--primary-light);
+  margin-top: 1.25rem;
+}
